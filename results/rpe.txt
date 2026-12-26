@@ -1,0 +1,31 @@
+--------------------------------------------------------------------------------
+Loaded 2757 stamps and poses from: gps.tum
+Loaded 5448 stamps and poses from: fastlio.tum
+--------------------------------------------------------------------------------
+Synchronizing trajectories (nearest_time method)...
+Timestamps are sorted, using binary search for matching.
+Found 2755 of max. 2757 possible matching timestamps between...
+	gps.tum
+and:	fastlio.tum
+..with max. time diff.: 0.1 (s) and time offset: 0.0 (s).
+--------------------------------------------------------------------------------
+Found 2637 pairs with delta 10.0 (m) among 2755 poses using all pairs.
+Compared 0 relative pose pairs, delta = 10.0 (m) with all pairs.
+Calculating RPE for point distance pose relation...
+--------------------------------------------------------------------------------
+RPE w.r.t. point distance (m)
+for delta = 10.0 (m) using all pairs
+(not aligned)
+
+       max	0.486301
+      mean	0.071936
+    median	0.064055
+       min	0.000124
+      rmse	0.087745
+       sse	20.302824
+       std	0.050244
+
+--------------------------------------------------------------------------------
+Plotting results... 
+Plot saved to rpe_raw.png
+Plot saved to rpe_map.png

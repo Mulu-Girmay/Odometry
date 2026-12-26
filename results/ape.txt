@@ -1,0 +1,38 @@
+--------------------------------------------------------------------------------
+Loaded 2757 stamps and poses from: gps.tum
+Loaded 5448 stamps and poses from: fastlio.tum
+--------------------------------------------------------------------------------
+Synchronizing trajectories (nearest_time method)...
+Timestamps are sorted, using binary search for matching.
+Found 2755 of max. 2757 possible matching timestamps between...
+	gps.tum
+and:	fastlio.tum
+..with max. time diff.: 0.1 (s) and time offset: 0.0 (s).
+--------------------------------------------------------------------------------
+Aligning using Umeyama's method...
+Rotation of alignment:
+[[ 0.04994841  0.99476905  0.08910498]
+ [-0.99871233  0.04895415  0.01331038]
+ [ 0.00887869 -0.08965507  0.9959333 ]]
+Translation of alignment:
+[ 0.623557    0.81690374 -1.15574749]
+Scale correction: 1.0
+--------------------------------------------------------------------------------
+Compared 2755 absolute pose pairs.
+Calculating APE for translation part pose relation...
+--------------------------------------------------------------------------------
+APE w.r.t. translation part (m)
+(with SE(3) Umeyama alignment)
+
+       max	1.560543
+      mean	0.483862
+    median	0.434986
+       min	0.030632
+      rmse	0.529509
+       sse	772.447132
+       std	0.215075
+
+--------------------------------------------------------------------------------
+Plotting results... 
+Plot saved to ape_raw.png
+Plot saved to ape_map.png
