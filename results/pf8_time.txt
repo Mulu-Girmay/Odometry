@@ -1,0 +1,1 @@
+[fastlio_mapping-1] [ mapping ]: time: IMU + Map + Input Downsample: 0.001719 ave match: 0.011316 ave solve: 0.001266  ave ICP: 0.005173  map incre: 0.000246 ave total: 0.018155 icp: 0.012621 construct H: 0.000158 

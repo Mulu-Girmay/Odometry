@@ -1,0 +1,27 @@
+--------------------------------------------------------------------------------
+Loaded 2757 stamps and poses from: gps.tum
+Loaded 5462 stamps and poses from: pf8.tum
+--------------------------------------------------------------------------------
+Synchronizing trajectories (nearest_time method)...
+Timestamps are sorted, using binary search for matching.
+Found 2755 of max. 2757 possible matching timestamps between...
+	gps.tum
+and:	pf8.tum
+..with max. time diff.: 0.1 (s) and time offset: 0.0 (s).
+--------------------------------------------------------------------------------
+Found 2637 pairs with delta 10.0 (m) among 2755 poses using all pairs.
+Compared 0 relative pose pairs, delta = 10.0 (m) with all pairs.
+Calculating RPE for point distance pose relation...
+--------------------------------------------------------------------------------
+RPE w.r.t. point distance (m)
+for delta = 10.0 (m) using all pairs
+(not aligned)
+
+       max	1.202930
+      mean	0.077794
+    median	0.065962
+       min	0.000088
+      rmse	0.111578
+       sse	32.829982
+       std	0.079986
+

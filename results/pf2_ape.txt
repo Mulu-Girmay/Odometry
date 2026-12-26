@@ -1,0 +1,34 @@
+--------------------------------------------------------------------------------
+Loaded 2757 stamps and poses from: gps.tum
+Loaded 5461 stamps and poses from: pf2.tum
+--------------------------------------------------------------------------------
+Synchronizing trajectories (nearest_time method)...
+Timestamps are sorted, using binary search for matching.
+Found 2755 of max. 2757 possible matching timestamps between...
+	gps.tum
+and:	pf2.tum
+..with max. time diff.: 0.1 (s) and time offset: 0.0 (s).
+--------------------------------------------------------------------------------
+Aligning using Umeyama's method...
+Rotation of alignment:
+[[-0.16959692  0.96144646  0.21646613]
+ [-0.89568327 -0.05875326 -0.4407942 ]
+ [-0.41108193 -0.26864243  0.87111589]]
+Translation of alignment:
+[-0.52156733 -0.8533342  -0.89231734]
+Scale correction: 1.0
+--------------------------------------------------------------------------------
+Compared 2755 absolute pose pairs.
+Calculating APE for translation part pose relation...
+--------------------------------------------------------------------------------
+APE w.r.t. translation part (m)
+(with SE(3) Umeyama alignment)
+
+       max	1.733223
+      mean	0.472934
+    median	0.439324
+       min	0.015570
+      rmse	0.512805
+       sse	724.480029
+       std	0.198249
+
