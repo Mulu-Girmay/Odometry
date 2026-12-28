@@ -25,18 +25,7 @@ cd ~/datasets
 ~/.local/bin/rosbags-convert --src park_dataset.bag --dst park_ros2
 ```
 
-Humble cannot read the converted metadata. Fix it (see problems.md):
 
-```bash
-python3 - <<'EOF'
-import yaml
-p = 'park_ros2/metadata.yaml'
-d = yaml.safe_load(open(p))
-for t in d['rosbag2_bagfile_information']['topics_with_message_count']:
-    t['topic_metadata']['offered_qos_profiles'] = ''
-yaml.safe_dump(d, open(p, 'w'), sort_keys=False)
-EOF
-```
 
 ## Run
 Clone this repository to `~/Odometry`. In every terminal, source `/opt/ros/humble/setup.bash` and `~/ws/install/setup.bash`.
