@@ -65,7 +65,7 @@ evo_config set plot_backend Agg
 cd ~/Odometry/results
 evo_ape tum gps.tum fastlio.tum -va --t_max_diff 0.1 --plot_mode xy --save_plot ape.png
 evo_ape tum gps.tum fastlio.tum -va --t_max_diff 0.1 --project_to_plane xy
-evo_rpe tum gps.tum fastlio.tum -v --t_max_diff 0.1 -r point_distance -d 10 -u m --all_pairs --plot_mode xy --save_plot rpe.png
+evo_rpe tum gps.tum fastlio.tum -va --t_max_diff 0.1 -r point_distance -d 10 -u m --all_pairs --plot_mode xy --save_plot rpe.png
 evo_ape tum gps.tum fastlio.tum -va --n_to_align 200 --t_max_diff 0.1
 ```
 
